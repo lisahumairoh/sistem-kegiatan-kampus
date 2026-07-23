@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+/node_modules
+*/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Frontend Next.js build output
+.next/
+out/
+build/
+frontend/.next/
+frontend/out/
+
+# Backend Uploads
+backend/uploads/
+uploads/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Misc
+coverage/
+.nyc_output/
+*.log
